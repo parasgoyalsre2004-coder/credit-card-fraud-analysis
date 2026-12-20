@@ -190,3 +190,8 @@ The analysis included:
 These SQL techniques were used to aggregate
 transaction data, compare fraud patterns,
 and rank transaction categories.
+
+## 📊 Power BI Dashboard
+
+The following dashboard visualizes credit card fraud patterns, transaction risks, and key fraud indicators.
+![Credit Card Fraud Analysis Dashboard](Powerbi_dashboard/fraud_analysis_dashboard.png)
