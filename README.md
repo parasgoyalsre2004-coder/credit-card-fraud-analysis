@@ -348,6 +348,16 @@ practices and transaction security.
 ### 3. Merchant Fraud Contribution
 ![Fraud Contribution](merchant_fraud_contribution.png)
 
+### 4. Foreign vs Domestic Transaction Analysis
+
+![Foreign vs Domestic Fraud Analysis](foreign_domestic_fraud.png)
+
+**Key Findings:**
+- Foreign transactions recorded a fraud rate of 5.89%.
+- Domestic transactions recorded a fraud rate of 1.42%.
+- Foreign transactions had approximately 4.15 times the fraud rate.
+
+
 ## 📊 Power BI Dashboard
 
 The following dashboard visualizes credit card fraud patterns, transaction risks, and key fraud indicators.
