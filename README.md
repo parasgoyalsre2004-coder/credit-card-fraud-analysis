@@ -339,6 +339,15 @@ These findings support further investigation
 into the relationship between authentication
 practices and transaction security.
 
+### 1. Authentication Method Analysis
+![Authentication Analysis](authentication_fraud.png)
+
+### 2. Merchant Category Fraud Rate
+![Merchant Fraud Rate](merchant_fraud_rate.png)
+
+### 3. Merchant Fraud Contribution
+![Fraud Contribution](merchant_fraud_contribution.png)
+
 ## 📊 Power BI Dashboard
 
 The following dashboard visualizes credit card fraud patterns, transaction risks, and key fraud indicators.
