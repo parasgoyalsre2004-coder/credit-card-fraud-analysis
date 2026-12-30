@@ -361,7 +361,7 @@ practices and transaction security.
 ## 📊 Power BI Dashboard
 
 The following dashboard visualizes credit card fraud patterns, transaction risks, and key fraud indicators.
-![Credit Card Fraud Analysis Dashboard](Powerbi_dashboard/fraud_analysis_dashboard.png)
+![Fraud Analysis Dashboard](fraud_analysis_dashboard.png)
 
 ## Business Problems, Analytical Methods and Recommendations
 
